@@ -15,7 +15,7 @@ help:
 	@echo "md         resume.json -> $(CV).md"
 	@echo "docx       resume.json -> $(CV).docx"
 	@echo "pdf        $(CV).docx  -> $(CV).pdf"
-	@echo "all        json, md, docx and pdf"
+	@echo "all-docs   json, md, docx and pdf"
 	@echo "diff       what a hand-edited docx says that resume.yml does not"
 	@echo "print      legacy: PDF printed from the running site (needs 'make run')"
 	@echo "images     losslessly shrink $(IMG_DIR)/ in place (safe to repeat)"

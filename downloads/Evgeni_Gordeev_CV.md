@@ -28,7 +28,7 @@ Drives projects from conception through production, with a focus on automation, 
 
 ### [Traction AG](https://tractionag.com)
 
-**Principal Infrastructure and Site Reliability Engineer** | 01/2024 - Present
+**Principal Infrastructure and Site Reliability Engineer** | 01/2024 - 08/2026
 
 In charge of: Conservis / Granular farm management and Traction accounting: AWS and EKS, GitLab CI/CD, observability, disaster recovery, cost, and security posture (zero-trust VPN, endpoint protection, WAF).
 
